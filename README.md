@@ -1,6 +1,13 @@
 # 🎓 Student Performance Prediction
 
+## 🌐 Live Demo
+
+You can try the deployed application here:
+
+🔗 https://student-performance-prediction-ariyan.streamlit.app/
+
 This project predicts students’ final grades using Machine Learning.
+
 
 ## 🔍 Project Overview
 - Built using Random Forest Regression
